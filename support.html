@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Support - Khatma App</title>
+  <meta name="description" content="Get help with Khatma App. Contact support, find answers to common questions.">
+  <link rel="icon" type="image/png" href="icon.png">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      color: #1E293B;
+      background: #F8FAFC;
+      line-height: 1.7;
+    }
+    html[dir="rtl"] body {
+      font-family: 'SF Arabic', 'Geeza Pro', 'Simplified Arabic', Tahoma, sans-serif;
+    }
+    a { color: #0891B2; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .lang-toggle {
+      position: fixed;
+      top: 16px;
+      right: 16px;
+      z-index: 100;
+      background: rgba(255,255,255,0.95);
+      border: 1px solid #e5e7eb;
+      border-radius: 10px;
+      padding: 8px 14px;
+      cursor: pointer;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: #1E4D2B;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      transition: transform 0.2s;
+    }
+    .lang-toggle:hover { transform: translateY(-1px); }
+    .lang-toggle svg { width: 18px; height: 18px; }
+    html[dir="rtl"] .lang-toggle { right: auto; left: 16px; }
+
+    .nav {
+      background: #1E4D2B;
+      padding: 16px 20px;
+      text-align: center;
+    }
+    .nav a {
+      color: white;
+      font-weight: 600;
+      font-size: 1.1rem;
+    }
+
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 40px 20px 60px;
+    }
+    h1 {
+      font-size: 2rem;
+      color: #1E4D2B;
+      margin-bottom: 8px;
+    }
+    .intro {
+      color: #64748B;
+      margin-bottom: 32px;
+      font-size: 1.05rem;
+    }
+    h2 {
+      font-size: 1.3rem;
+      color: #1E4D2B;
+      margin-top: 32px;
+      margin-bottom: 16px;
+    }
+    p {
+      margin-bottom: 16px;
+      color: #374151;
+    }
+
+    .contact-card {
+      background: white;
+      border-radius: 16px;
+      padding: 32px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+      margin-bottom: 40px;
+      text-align: center;
+    }
+    .contact-card .email-icon {
+      font-size: 2.5rem;
+      margin-bottom: 12px;
+    }
+    .contact-card h3 {
+      font-size: 1.2rem;
+      color: #1E4D2B;
+      margin-bottom: 8px;
+    }
+    .contact-card a.email-link {
+      display: inline-block;
+      background: linear-gradient(135deg, #1E4D2B, #0891B2);
+      color: white;
+      padding: 12px 28px;
+      border-radius: 12px;
+      font-weight: 600;
+      font-size: 1rem;
+      margin-top: 12px;
+      transition: transform 0.2s;
+    }
+    .contact-card a.email-link:hover {
+      transform: translateY(-2px);
+      text-decoration: none;
+    }
+
+    .faq-item {
+      background: white;
+      border-radius: 12px;
+      padding: 20px 24px;
+      margin-bottom: 12px;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+    }
+    .faq-item h3 {
+      font-size: 1rem;
+      color: #1E4D2B;
+      margin-bottom: 8px;
+    }
+    .faq-item p {
+      color: #64748B;
+      font-size: 0.95rem;
+      margin-bottom: 0;
+    }
+
+    .footer {
+      background: #1E293B;
+      color: #94A3B8;
+      text-align: center;
+      padding: 24px 20px;
+      font-size: 0.85rem;
+    }
+    .footer a { color: #CBD5E1; }
+
+    @media (max-width: 600px) {
+      h1 { font-size: 1.5rem; }
+    }
+  </style>
+</head>
+<body>
+  <button class="lang-toggle" onclick="toggleLang()">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+    <span id="lang-label">العربية</span>
+  </button>
+
+  <nav class="nav">
+    <a href="index.html" data-en="Khatma App" data-ar="تطبيق ختمة">Khatma App</a>
+  </nav>
+
+  <div class="container">
+    <!-- English Content -->
+    <div id="content-en">
+      <h1>Support</h1>
+      <p class="intro">Need help with Khatma? We're here for you.</p>
+
+      <div class="contact-card">
+        <div class="email-icon">&#9993;</div>
+        <h3>Contact Us</h3>
+        <p>Have a question, found a bug, or want to share feedback? Send us an email and we'll get back to you.</p>
+        <a href="mailto:khatma.tech@gmail.com" class="email-link">khatma.tech@gmail.com</a>
+      </div>
+
+      <h2>Frequently Asked Questions</h2>
+
+      <div class="faq-item">
+        <h3>What is a Khatma?</h3>
+        <p>A Khatma is a collective Quran reading where the Quran is divided among a group of people. Each person reads their assigned sections, and together the group completes the entire Quran.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>How do I create a Khatma?</h3>
+        <p>After signing in, go to the Khatmas tab and tap "Create Khatma." Choose a title, select how to divide the Quran (by Juz, Hizb, Surah, or Pages), and share the invite code with your group.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>How do I join a Khatma?</h3>
+        <p>Tap "Join Khatma" on the Khatmas tab and enter the invite code shared by the group creator. You'll be added to the group and can claim sections to read.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>Can I use the app in Arabic?</h3>
+        <p>Yes! Khatma fully supports both Arabic and English. Go to Settings to switch your language. The interface will automatically adjust to right-to-left layout for Arabic.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>How do notifications work?</h3>
+        <p>You'll receive push notifications when group members complete their sections, when you receive a nudge, or when a Khatma is fully completed. You can manage notification preferences in your device settings.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>How do I delete my account?</h3>
+        <p>To delete your account and all associated data, please contact us at <a href="mailto:khatma.tech@gmail.com">khatma.tech@gmail.com</a>. We will process your request and permanently remove your data.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>Is the app free?</h3>
+        <p>Yes, Khatma is completely free to use. There are no in-app purchases or subscriptions.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>Which devices are supported?</h3>
+        <p>Khatma is available on iOS (iPhone and iPad) and Android devices.</p>
+      </div>
+    </div>
+
+    <!-- Arabic Content -->
+    <div id="content-ar" style="display:none;">
+      <h1>الدعم</h1>
+      <p class="intro">هل تحتاج إلى مساعدة في تطبيق ختمة؟ نحن هنا لمساعدتك.</p>
+
+      <div class="contact-card">
+        <div class="email-icon">&#9993;</div>
+        <h3>تواصل معنا</h3>
+        <p>هل لديك سؤال، أو وجدت خطأ، أو تريد مشاركة ملاحظاتك؟ أرسل لنا بريدًا إلكترونيًا وسنرد عليك.</p>
+        <a href="mailto:khatma.tech@gmail.com" class="email-link">khatma.tech@gmail.com</a>
+      </div>
+
+      <h2>الأسئلة الشائعة</h2>
+
+      <div class="faq-item">
+        <h3>ما هي الختمة؟</h3>
+        <p>الختمة هي قراءة جماعية للقرآن الكريم حيث يُقسّم القرآن بين مجموعة من الأشخاص. يقرأ كل شخص الأقسام المُسندة إليه، وتُتمّ المجموعة معًا القرآن كاملًا.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>كيف أنشئ ختمة؟</h3>
+        <p>بعد تسجيل الدخول، انتقل إلى تبويب الختمات واضغط على "إنشاء ختمة". اختر عنوانًا، وحدد طريقة تقسيم القرآن (حسب الجزء أو الحزب أو السورة أو الصفحات)، ثم شارك رمز الدعوة مع مجموعتك.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>كيف أنضم إلى ختمة؟</h3>
+        <p>اضغط على "الانضمام إلى ختمة" في تبويب الختمات وأدخل رمز الدعوة الذي شاركه منشئ المجموعة. ستتم إضافتك إلى المجموعة ويمكنك اختيار أقسام للقراءة.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>هل يمكنني استخدام التطبيق بالعربية؟</h3>
+        <p>نعم! يدعم تطبيق ختمة اللغتين العربية والإنجليزية بالكامل. انتقل إلى الإعدادات لتغيير اللغة. ستتحول الواجهة تلقائيًا إلى تنسيق من اليمين إلى اليسار للعربية.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>كيف تعمل الإشعارات؟</h3>
+        <p>ستتلقى إشعارات عندما يُتمّ أعضاء المجموعة أقسامهم، أو عندما تتلقى تذكيرًا، أو عند اكتمال الختمة بالكامل. يمكنك إدارة تفضيلات الإشعارات من إعدادات جهازك.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>كيف أحذف حسابي؟</h3>
+        <p>لحذف حسابك وجميع البيانات المرتبطة به، يُرجى التواصل معنا على <a href="mailto:khatma.tech@gmail.com">khatma.tech@gmail.com</a>. سنعالج طلبك ونحذف بياناتك نهائيًا.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>هل التطبيق مجاني؟</h3>
+        <p>نعم، تطبيق ختمة مجاني بالكامل. لا توجد مشتريات داخل التطبيق أو اشتراكات.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>ما الأجهزة المدعومة؟</h3>
+        <p>تطبيق ختمة متاح على أجهزة iOS (آيفون وآيباد) وأجهزة أندرويد.</p>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <span><a href="index.html" data-en="Home" data-ar="الرئيسية">Home</a> &nbsp;&middot;&nbsp; <a href="privacy.html" data-en="Privacy Policy" data-ar="سياسة الخصوصية">Privacy Policy</a></span>
+    <p style="margin-top: 8px;" data-en="&copy; 2025 Khatma App. All rights reserved." data-ar="&copy; 2025 تطبيق ختمة. جميع الحقوق محفوظة.">&copy; 2025 Khatma App. All rights reserved.</p>
+  </footer>
+
+  <script>
+    function getLang() {
+      return localStorage.getItem('khatma-lang') || 'en';
+    }
+
+    function setLang(lang) {
+      localStorage.setItem('khatma-lang', lang);
+      applyLang(lang);
+    }
+
+    function toggleLang() {
+      var current = getLang();
+      setLang(current === 'en' ? 'ar' : 'en');
+    }
+
+    function applyLang(lang) {
+      var html = document.documentElement;
+      html.setAttribute('lang', lang);
+      html.setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
+
+      document.getElementById('lang-label').textContent = lang === 'ar' ? 'English' : 'العربية';
+
+      document.getElementById('content-en').style.display = lang === 'en' ? 'block' : 'none';
+      document.getElementById('content-ar').style.display = lang === 'ar' ? 'block' : 'none';
+
+      var els = document.querySelectorAll('[data-en]');
+      for (var i = 0; i < els.length; i++) {
+        var el = els[i];
+        el.innerHTML = lang === 'ar' ? el.getAttribute('data-ar') : el.getAttribute('data-en');
+      }
+    }
+
+    applyLang(getLang());
+  </script>
+</body>
+</html>
